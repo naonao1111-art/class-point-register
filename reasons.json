@@ -1210,5 +1210,12 @@
     "studentName": "潘烨磊",
     "delta": -0.5,
     "reason": "11月末扣分0.5"
+  },
+  {
+    "timestamp": "2026-12-04 06:37:56",
+    "studentId": "039",
+    "studentName": "胡宵",
+    "delta": -0.5,
+    "reason": "11月末扣分0.5"
   }
 ]
