@@ -1339,5 +1339,19 @@
     "studentName": "刘博凯",
     "delta": 0.2,
     "reason": "开班会课"
+  },
+  {
+    "timestamp": "2026-12-13 23:52:45",
+    "studentId": "015",
+    "studentName": "冯永昊",
+    "delta": 3,
+    "reason": "期中考年排前10"
+  },
+  {
+    "timestamp": "2026-12-13 23:52:45",
+    "studentId": "022",
+    "studentName": "方晟睿",
+    "delta": 3,
+    "reason": "期中考年排前10"
   }
 ]
