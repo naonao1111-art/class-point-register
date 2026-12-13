@@ -1231,5 +1231,19 @@
     "studentName": "朱晨曦",
     "delta": -0.2,
     "reason": "上课睡觉"
+  },
+  {
+    "timestamp": "2026-12-13 15:51:31",
+    "studentId": "017",
+    "studentName": "黄智恒",
+    "delta": -0.5,
+    "reason": "扣分0.5头发长"
+  },
+  {
+    "timestamp": "2026-12-13 15:51:31",
+    "studentId": "044",
+    "studentName": "金智宸",
+    "delta": -0.5,
+    "reason": "扣分0.5头发长"
   }
 ]
