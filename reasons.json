@@ -1245,5 +1245,47 @@
     "studentName": "金智宸",
     "delta": -0.5,
     "reason": "扣分0.5头发长"
+  },
+  {
+    "timestamp": "2026-12-13 15:52:31",
+    "studentId": "010",
+    "studentName": "陈静怡",
+    "delta": -0.2,
+    "reason": "纪律差once"
+  },
+  {
+    "timestamp": "2026-12-13 15:52:31",
+    "studentId": "017",
+    "studentName": "黄智恒",
+    "delta": -0.2,
+    "reason": "纪律差once"
+  },
+  {
+    "timestamp": "2026-12-13 15:52:31",
+    "studentId": "025",
+    "studentName": "俞齐",
+    "delta": -0.2,
+    "reason": "纪律差once"
+  },
+  {
+    "timestamp": "2026-12-13 15:52:31",
+    "studentId": "027",
+    "studentName": "吕峥程",
+    "delta": -0.2,
+    "reason": "纪律差once"
+  },
+  {
+    "timestamp": "2026-12-13 15:52:31",
+    "studentId": "029",
+    "studentName": "濮天昊",
+    "delta": -0.2,
+    "reason": "纪律差once"
+  },
+  {
+    "timestamp": "2026-12-13 15:52:31",
+    "studentId": "031",
+    "studentName": "刘博凯",
+    "delta": -0.2,
+    "reason": "纪律差once"
   }
 ]
