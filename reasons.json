@@ -1332,5 +1332,12 @@
     "studentName": "刘德临",
     "delta": -0.1,
     "reason": "非病假不返校"
+  },
+  {
+    "timestamp": "2026-12-13 23:52:04",
+    "studentId": "031",
+    "studentName": "刘博凯",
+    "delta": 0.2,
+    "reason": "开班会课"
   }
 ]
