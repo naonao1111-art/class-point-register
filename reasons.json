@@ -1318,5 +1318,19 @@
     "delta": -0.2,
     "reason": "纪律差once",
     "id": "2026-12-13 15:52:31_031_-0.2"
+  },
+  {
+    "timestamp": "2026-12-13 23:51:45",
+    "studentId": "040",
+    "studentName": "朱熙元",
+    "delta": -0.1,
+    "reason": "非病假不返校"
+  },
+  {
+    "timestamp": "2026-12-13 23:51:45",
+    "studentId": "043",
+    "studentName": "刘德临",
+    "delta": -0.1,
+    "reason": "非病假不返校"
   }
 ]
