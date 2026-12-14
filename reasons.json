@@ -1353,5 +1353,19 @@
     "studentName": "方晟睿",
     "delta": 3,
     "reason": "期中考年排前10"
+  },
+  {
+    "timestamp": "2026-12-14 22:29:32",
+    "studentId": "023",
+    "studentName": "牧周磊",
+    "delta": -0.5,
+    "reason": "扣分0.5"
+  },
+  {
+    "timestamp": "2026-12-14 22:29:32",
+    "studentId": "046",
+    "studentName": "刘昊",
+    "delta": -0.5,
+    "reason": "扣分0.5"
   }
 ]
