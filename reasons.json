@@ -1402,5 +1402,12 @@
     "studentName": "潘烨磊",
     "delta": -0.5,
     "reason": "12.21扣分0.5"
+  },
+  {
+    "timestamp": "2026-12-27 11:05:40",
+    "studentId": "016",
+    "studentName": "徐志翔",
+    "delta": -0.5,
+    "reason": "12.24扣分0.5"
   }
 ]
