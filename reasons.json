@@ -1395,5 +1395,12 @@
     "studentName": "陈静怡",
     "delta": -0.2,
     "reason": "12.24纪律差once"
+  },
+  {
+    "timestamp": "2026-12-27 11:05:31",
+    "studentId": "026",
+    "studentName": "潘烨磊",
+    "delta": -0.5,
+    "reason": "12.21扣分0.5"
   }
 ]
