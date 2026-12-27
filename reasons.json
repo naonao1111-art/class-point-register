@@ -1367,5 +1367,19 @@
     "studentName": "刘昊",
     "delta": -0.5,
     "reason": "扣分0.5"
+  },
+  {
+    "timestamp": "2026-12-27 11:04:19",
+    "studentId": "006",
+    "studentName": "马伊韩",
+    "delta": -0.5,
+    "reason": "扣分0.5迟到"
+  },
+  {
+    "timestamp": "2026-12-27 11:04:19",
+    "studentId": "029",
+    "studentName": "濮天昊",
+    "delta": -0.5,
+    "reason": "扣分0.5迟到"
   }
 ]
