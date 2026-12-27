@@ -1381,5 +1381,12 @@
     "studentName": "濮天昊",
     "delta": -0.5,
     "reason": "扣分0.5迟到"
+  },
+  {
+    "timestamp": "2026-12-27 11:04:49",
+    "studentId": "031",
+    "studentName": "刘博凯",
+    "delta": 0.2,
+    "reason": "开班会课"
   }
 ]
