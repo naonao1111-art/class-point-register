@@ -1409,5 +1409,96 @@
     "studentName": "徐志翔",
     "delta": -0.5,
     "reason": "12.24扣分0.5"
+  },
+  {
+    "timestamp": "2027-01-01 17:54:54",
+    "studentId": "002",
+    "studentName": "胡凯琳",
+    "delta": -0.2,
+    "reason": "非病假不返校*2"
+  },
+  {
+    "timestamp": "2027-01-01 17:54:54",
+    "studentId": "005",
+    "studentName": "沈姚栎",
+    "delta": -0.2,
+    "reason": "非病假不返校*2"
+  },
+  {
+    "timestamp": "2027-01-01 17:54:54",
+    "studentId": "006",
+    "studentName": "马伊韩",
+    "delta": -0.2,
+    "reason": "非病假不返校*2"
+  },
+  {
+    "timestamp": "2027-01-01 17:54:54",
+    "studentId": "007",
+    "studentName": "金鑫璇",
+    "delta": -0.2,
+    "reason": "非病假不返校*2"
+  },
+  {
+    "timestamp": "2027-01-01 17:54:54",
+    "studentId": "009",
+    "studentName": "陆玛俐",
+    "delta": -0.2,
+    "reason": "非病假不返校*2"
+  },
+  {
+    "timestamp": "2027-01-01 17:54:54",
+    "studentId": "021",
+    "studentName": "朱晨曦",
+    "delta": -0.2,
+    "reason": "非病假不返校*2"
+  },
+  {
+    "timestamp": "2027-01-01 17:54:54",
+    "studentId": "027",
+    "studentName": "吕峥程",
+    "delta": -0.2,
+    "reason": "非病假不返校*2"
+  },
+  {
+    "timestamp": "2027-01-01 17:54:54",
+    "studentId": "029",
+    "studentName": "濮天昊",
+    "delta": -0.2,
+    "reason": "非病假不返校*2"
+  },
+  {
+    "timestamp": "2027-01-01 17:54:54",
+    "studentId": "031",
+    "studentName": "刘博凯",
+    "delta": -0.2,
+    "reason": "非病假不返校*2"
+  },
+  {
+    "timestamp": "2027-01-01 17:54:54",
+    "studentId": "034",
+    "studentName": "盛睿良",
+    "delta": -0.2,
+    "reason": "非病假不返校*2"
+  },
+  {
+    "timestamp": "2027-01-01 17:54:54",
+    "studentId": "039",
+    "studentName": "胡宵",
+    "delta": -0.2,
+    "reason": "非病假不返校*2"
+  },
+  {
+    "timestamp": "2027-01-01 17:54:54",
+    "studentId": "040",
+    "studentName": "朱熙元",
+    "delta": -0.2,
+    "reason": "非病假不返校*2"
+  },
+  {
+    "timestamp": "2027-01-01 17:54:54",
+    "studentId": "043",
+    "studentName": "刘德临",
+    "delta": -0.2,
+    "reason": "非病假不返校*2"
   }
 ]
